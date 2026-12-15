@@ -18,13 +18,19 @@ All facts on the site come from public listings. Anything not found is marked on
 
 Not verified: email, official website (pizzabanda.pl is down), Tripadvisor listing, holiday hours, in-restaurant prices, allergens, Classica pizzas at Szeroka.
 
-## Photo credits (Unsplash licence, free to use)
-- Foad Roshan: https://unsplash.com/photos/a-close-up-shows-a-delicious-cheesy-pepperoni-pizza-0ixZx7iwgyc
-- Wasim A. Elburawi: https://unsplash.com/photos/a-slice-of-pizza-being-pulled-with-cheese-qejZbFkU8n4
-- Abhishek Hajare: https://unsplash.com/photos/a-square-pizza-with-tomatoes-and-cheese-on-a-wooden-tray-0UcHlaN-hgQ
-- Christopher Stites: https://unsplash.com/photos/rechteckige-pizzen-mit-verschiedenen-belagen-darunter-kase-und-oliven-fAqPld8p0R8
-- Will Ma: https://unsplash.com/photos/a-large-pizza-sitting-on-top-of-a-wooden-table-38WKXFysDKc
-- Adhitya Sibikumar: https://unsplash.com/photos/chef-working-at-a-pizza-oven-in-a-restaurant-kitchen-n0YLKNwgbpI
-- Ike Ellyana: https://unsplash.com/photos/a-tall-glass-of-lemonade-with-fruit-garnish-Foc83_TsoJk
+## Photo credits (all illustrative, free licences)
+Pexels licence (https://www.pexels.com/license/) and Unsplash licence (https://unsplash.com/license): free to use, attribution not required but given.
+- Hero: khezez, Pexels: https://www.pexels.com/photo/square-pepperoni-pizza-on-a-marble-counter-30301974/
+- Square pepperoni on plate: khezez, Pexels: https://www.pexels.com/photo/appetizing-square-pepperoni-pizza-on-plate-29966770/
+- Chef serving square pizza: Anna Shvets, Pexels: https://www.pexels.com/photo/a-chef-serving-a-square-pizza-5953570/
+- Pizza in metal pan: Anna Guerrero, Pexels: https://www.pexels.com/photo/pizza-dish-on-metal-tray-10802337/
+- Pepperoni close-up: Polina Tankilevitch, Pexels: https://www.pexels.com/photo/sliced-pepperoni-pizza-in-close-up-view-4109085/
+- Cheese crust close-up: Diana, Pexels: https://www.pexels.com/photo/cheese-pizza-13214436/
+- Square-cut slices: Sadia Alam, Unsplash: https://unsplash.com/photos/a-variety-of-different-pizzas-cut-into-squares-to58jbQ2ElM
+- Rectangular pizzas: Christopher Stites, Unsplash: https://unsplash.com/photos/rechteckige-pizzen-mit-verschiedenen-belagen-darunter-kase-und-oliven-fAqPld8p0R8
+- Square tomato pizza: Abhishek Hajare, Unsplash: https://unsplash.com/photos/a-square-pizza-with-tomatoes-and-cheese-on-a-wooden-tray-0UcHlaN-hgQ
 
 Fonts (self-hosted, SIL OFL): Anton, Fraunces, DM Sans.
+
+## Find your pie
+The picker only recommends real menu pizzas. Heat, meat and mood tags in data/menu.json are derived from each pizza's listed ingredients.

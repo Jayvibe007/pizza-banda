@@ -2,227 +2,279 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pizza Banda · Detroit-style pizza in Gdańsk Old Town</title>
-<meta name="description" content="Pizza Banda, ul. Szeroka 121/122, Gdańsk Old Town. Detroit-style pizza: crispy cheesy edges, fluffy middle, sauce on top. Call, get directions or order online.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pizza Banda · Detroit-style pizza · Gdańsk Old Town</title>
+<meta name="description" content="Pizza Banda, ul. Szeroka 121/122, Gdańsk Old Town. Detroit-style square pan pizza with crispy cheese edges and sauce on top. Find your pie, see the menu, call or order online.">
 <meta property="og:title" content="Pizza Banda · Detroit-style pizza in Gdańsk">
-<meta property="og:description" content="Square pan pizza with crispy cheesy edges, on Szeroka street in Gdańsk Old Town.">
+<meta property="og:description" content="Square pan pizza with crispy cheese edges, on Szeroka street in Gdańsk Old Town.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://jayvibe007.github.io/pizza-banda/assets/img/og-image.jpg">
-<meta name="theme-color" content="#c8201c">
+<meta name="theme-color" content="#0d0b0a">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" type="image/webp" href="assets/img/hero-tall-600.webp" imagesrcset="assets/img/hero-tall-600.webp 600w, assets/img/hero-tall-900.webp 900w, assets/img/hero-tall-1200.webp 1200w" imagesizes="100vw" media="(max-width: 760px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/img/hero-wide-1280.webp" imagesrcset="assets/img/hero-wide-828.webp 828w, assets/img/hero-wide-1280.webp 1280w, assets/img/hero-wide-1920.webp 1920w" imagesizes="100vw" media="(min-width: 761px)" fetchpriority="high">
 <link rel="preload" href="assets/fonts/anton-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="css/styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Pizza Banda","servesCuisine":["Pizza","Detroit-style pizza"],"address":{"@type":"PostalAddress","streetAddress":"Szeroka 121/122","postalCode":"80-835","addressLocality":"Gdańsk","addressCountry":"PL"},"telephone":"+48729776193","url":"https://jayvibe007.github.io/pizza-banda/"}</script>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Pizza Banda","servesCuisine":["Pizza","Detroit-style pizza"],"address":{"@type":"PostalAddress","streetAddress":"Szeroka 121/122","postalCode":"80-835","addressLocality":"Gdańsk","addressCountry":"PL"},"telephone":"+48729776193","url":"https://jayvibe007.github.io/pizza-banda/","sameAs":["https://www.instagram.com/pizza.banda/","https://www.facebook.com/pizzabanda"]}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="theme-lights" id="themeLights" aria-hidden="true"></div>
 <canvas id="fx" aria-hidden="true"></canvas>
 
-<header class="site-header" id="top">
-  <div class="wrap bar">
-    <a class="logo" href="#top" aria-label="Pizza Banda">
-      <svg viewBox="0 0 120 52" width="96" height="42" aria-hidden="true"><path d="M8 2h104a6 6 0 0 1 6 6v36a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6V8a6 6 0 0 1 6-6z" fill="#f6eedc"/><path d="M8 5h104a3 3 0 0 1 3 3v36a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z" fill="none" stroke="#c8201c" stroke-width="1.5"/><text x="60" y="21" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="13" letter-spacing="5" fill="#0f1e3d">PIZZA</text><text x="60" y="42" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="25" letter-spacing="2" fill="#c8201c">BANDA</text></svg>
-    </a>
+<header class="hdr" id="hdr">
+  <div class="banner" id="themeBanner" hidden><strong id="bannerTitle"></strong><span id="bannerText"></span></div>
+  <div class="hdr-bar">
+    <a class="wordmark" href="#top" aria-label="Pizza Banda, back to top"><span>PIZZA</span><b>BANDA</b></a>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="#pizza" data-i18n="nav.pizza">The pizza</a>
+      <a href="#finder" data-i18n="nav.finder">Find your pie</a>
       <a href="#menu" data-i18n="nav.menu">Menu</a>
-      <a href="#place" data-i18n="nav.place">The place</a>
-      <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
-      <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+      <a href="#room" data-i18n="nav.room">The room</a>
       <a href="#visit" data-i18n="nav.visit">Visit</a>
+      <a class="nav-call" href="tel:+48729776193">+48 729 776 193</a>
     </nav>
-    <div class="bar-right">
+    <div class="hdr-right">
       <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="pl" aria-pressed="false">PL</button></div>
-      <a class="btn btn-sm btn-call" href="tel:+48729776193"><span aria-hidden="true">☎</span> <span data-i18n="cta.call">Call</span></a>
-      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+      <a class="btn btn-red btn-order" href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener"><span data-i18n="cta.order">Order</span><i aria-hidden="true">↗</i></a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
     </div>
   </div>
 </header>
 
-<div class="banner" id="themeBanner" hidden><div class="wrap"><strong id="bannerTitle"></strong><span id="bannerText"></span></div></div>
-
-<main>
+<main id="main">
 <!-- HERO -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow" data-i18n="hero.eyebrow">Szeroka 121/122 · Gdańsk Old Town</p>
-      <h1><span data-i18n="hero.h1a">Square pizza.</span><br><span data-i18n="hero.h1b">Crispy cheesy edges.</span><br><em data-i18n="hero.h1c">Zero chill.</em></h1>
-      <p class="lede" data-i18n="hero.lede">Detroit-style pizza baked in a pan: fluffy in the middle, caramelised cheese up the sides, tomato sauce on top. Made to be shared, with a dip or three.</p>
-      <div class="cta-row">
-        <a class="btn btn-cream" href="tel:+48729776193"><span aria-hidden="true">☎</span> <span data-i18n="cta.call">Call</span> +48 729 776 193</a>
-        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Pizza+Banda,+Szeroka+121/122,+80-835+Gda%C5%84sk" target="_blank" rel="noopener"><span aria-hidden="true">➜</span> <span data-i18n="cta.directions">Directions</span></a>
-        <a class="btn btn-ghost" href="#order" data-i18n="cta.order">Order online</a>
+<section class="hero" id="top">
+  <picture class="hero-media">
+    <source media="(max-width: 760px)" type="image/webp" srcset="assets/img/hero-tall-600.webp 600w, assets/img/hero-tall-900.webp 900w, assets/img/hero-tall-1200.webp 1200w" sizes="100vw">
+    <img src="assets/img/hero-wide-1280.webp" srcset="assets/img/hero-wide-828.webp 828w, assets/img/hero-wide-1280.webp 1280w, assets/img/hero-wide-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="A square Detroit-style pepperoni pizza with a golden, crispy cheese crust on a pizza peel" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Detroit-style pizza · Szeroka 121/122 · Gdańsk Old Town</span></p>
+    <h1 class="hero-title">
+      <span class="ln"><span data-i18n="hero.l1">Square.</span></span>
+      <span class="ln ln-outline"><span data-i18n="hero.l2">Crispy.</span></span>
+      <span class="ln ln-red"><span data-i18n="hero.l3">Loud.</span></span>
+    </h1>
+    <div class="hero-foot">
+      <p class="hero-lede" data-i18n="hero.lede">Pan-baked Detroit pizza with caramelised cheese edges and the sauce on top. Square slices, made for sharing, in the middle of Gdańsk Old Town.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-cream btn-lg" href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener"><span data-i18n="cta.orderOnline">Order online</span><i aria-hidden="true">↗</i></a>
+        <a class="btn btn-glass btn-lg" href="tel:+48729776193"><span data-i18n="cta.call">Call</span></a>
+        <a class="btn btn-glass btn-lg" href="https://www.google.com/maps/dir/?api=1&destination=Pizza+Banda,+Szeroka+121/122,+80-835+Gda%C5%84sk" target="_blank" rel="noopener"><span data-i18n="cta.directions">Directions</span></a>
       </div>
-      <p class="hero-meta"><span class="dot"></span> <span data-i18n="hero.hours">Open daily 12:00–22:00</span> <span class="ph" data-i18n="ph.hoursShort">[hours to confirm]</span></p>
-    </div>
-    <div class="hero-art">
-      <div class="tray"><img src="assets/img/square-pizza-tray.webp" width="1300" height="1300" alt="A square pizza with tomatoes and cheese on a wooden tray"></div>
-      <svg class="stamp" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><circle cx="100" cy="100" r="96" fill="#f2b134"/><circle cx="100" cy="100" r="88" fill="none" stroke="#0f1e3d" stroke-width="2" stroke-dasharray="3 5"/><text font-family="Anton,Impact,sans-serif" font-size="17" fill="#0f1e3d"><textPath href="#circ" textLength="455" lengthAdjust="spacing">DETROIT STYLE ★ CRISPY EDGES ★ SQUARE PIE ★</textPath></text><text x="100" y="116" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="46" fill="#c8201c">PB</text></svg>
+      <p class="hero-hours"><span data-i18n="hero.hours">Daily 12:00–22:00</span> <span class="ph" data-i18n="ph.hoursShort">[hours to confirm]</span></p>
     </div>
   </div>
-  <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>CRISPY CHEESY EDGES</span><span>★</span><span>FLUFFY MIDDLE</span><span>★</span><span>SAUCE ON TOP</span><span>★</span><span>HOUSE DIPS</span><span>★</span><span>BUILT FOR SHARING</span><span>★</span><span>CRISPY CHEESY EDGES</span><span>★</span><span>FLUFFY MIDDLE</span><span>★</span><span>SAUCE ON TOP</span><span>★</span><span>HOUSE DIPS</span><span>★</span><span>BUILT FOR SHARING</span><span>★</span></div></div>
+  <p class="photo-credit hero-credit" data-i18n="credit.hero">Illustrative photo · khezez / Pexels</p>
+  <a class="scroll-cue" href="#manifesto" aria-label="Scroll down"><span></span></a>
 </section>
 
-<!-- THE PIZZA -->
-<section class="sec sec-cream" id="pizza">
-  <div class="wrap">
-    <p class="kicker" data-i18n="pizza.kicker">What is Detroit-style?</p>
-    <h2 data-i18n="pizza.h2">A pizza with a crust you can hear.</h2>
-    <div class="steps">
-      <article class="step"><span class="num">01</span><h3 data-i18n="pizza.s1h">The pan</h3><p data-i18n="pizza.s1p">It is baked in a rectangular steel pan, which is why every slice has corners. The dough rises right in the pan into a light, airy slab.</p></article>
-      <article class="step"><span class="num">02</span><h3 data-i18n="pizza.s2h">The edge</h3><p data-i18n="pizza.s2p">Cheese goes all the way to the sides and melts against the hot metal into a dark, crunchy, lacy frame. Everybody fights over the corner piece.</p></article>
-      <article class="step"><span class="num">03</span><h3 data-i18n="pizza.s3h">The sauce</h3><p data-i18n="pizza.s3p">Tomato sauce goes on top, so the crust stays crisp underneath. Then pick a dip: hot honey, blue cheese, chipotle and more.</p></article>
+<!-- MARQUEE -->
+<div class="marquees" aria-hidden="true">
+  <div class="mq mq-red"><div class="mq-track"><span>Crispy cheese edges</span><b>✺</b><span>Sauce on top</span><b>✺</b><span>Fluffy middle</span><b>✺</b><span>Square slices</span><b>✺</b><span>House dips</span><b>✺</b><span>Crispy cheese edges</span><b>✺</b><span>Sauce on top</span><b>✺</b><span>Fluffy middle</span><b>✺</b><span>Square slices</span><b>✺</b><span>House dips</span><b>✺</b></div></div>
+  <div class="mq mq-yellow"><div class="mq-track rev"><span>Detroit</span><b>●</b><span>Gdańsk</span><b>●</b><span>Szeroka 121/122</span><b>●</b><span>Detroit</span><b>●</b><span>Gdańsk</span><b>●</b><span>Szeroka 121/122</span><b>●</b><span>Detroit</span><b>●</b><span>Gdańsk</span><b>●</b><span>Szeroka 121/122</span><b>●</b><span>Detroit</span><b>●</b><span>Gdańsk</span><b>●</b><span>Szeroka 121/122</span><b>●</b></div></div>
+</div>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="manifesto">
+  <p class="kicker reveal" data-i18n="man.kicker">What is Detroit-style?</p>
+  <p class="manifesto-text" id="manifestoText" data-i18n="man.text">One pan. Cheese pushed all the way to the edge until it turns into a dark, crunchy, golden frame. A fluffy, airy middle. Tomato sauce on top, so the bottom stays crisp. Cut into squares, so everyone gets a corner. Well, almost everyone.</p>
+</section>
+
+<!-- ANATOMY -->
+<section class="anatomy" id="pizza">
+  <div class="anatomy-media" aria-hidden="true">
+    <div class="anatomy-frame">
+      <img class="an-img is-on" src="assets/img/pan-tray-800.webp" srcset="assets/img/pan-tray-800.webp 800w, assets/img/pan-tray-1200.webp 1200w, assets/img/pan-tray-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" width="1600" height="900" alt="" loading="lazy" decoding="async" data-step="1">
+      <img class="an-img" src="assets/img/cheese-edge-600.webp" srcset="assets/img/cheese-edge-600.webp 600w, assets/img/cheese-edge-1000.webp 1000w" sizes="(max-width: 900px) 100vw, 50vw" width="1000" height="1333" alt="" loading="lazy" decoding="async" data-step="2">
+      <img class="an-img" src="assets/img/square-plate-600.webp" srcset="assets/img/square-plate-600.webp 600w, assets/img/square-plate-1000.webp 1000w, assets/img/square-plate-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="2100" alt="" loading="lazy" decoding="async" data-step="3">
+      <span class="an-count"><b id="anNum">01</b>/03</span>
     </div>
-    <div class="story">
-      <div class="story-text">
-        <h3 data-i18n="story.h">Detroit in the Old Town</h3>
-        <p data-i18n="story.p1">Pizza Banda began in February 2025 as a small Detroit-style kitchen on Cedrowa street in Gdańsk, then moved to Szeroka street in the centre of the city in 2026.</p>
-        <p data-i18n="story.p2">The team went to the USA to learn the craft, and one of the pizzas on the menu, Milly's, is named after a Chicago place they trained at.</p>
-        <p class="ph-note" data-i18n="story.note">[Story to be confirmed and rewritten by the owner]</p>
+  </div>
+  <div class="anatomy-steps">
+    <article class="an-step is-on" data-step="1"><img class="an-inline" src="assets/img/pan-tray-800.webp" srcset="assets/img/pan-tray-800.webp 800w, assets/img/pan-tray-1200.webp 1200w, assets/img/pan-tray-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="A rectangular pizza in a metal baking pan" loading="lazy" decoding="async"><span class="an-n">01</span><h2 data-i18n="an.s1h">The pan</h2><p data-i18n="an.s1p">It bakes in a rectangular pan, which is why every slice has corners. The dough proofs right in the pan and rises into a light, airy slab.</p></article>
+    <article class="an-step" data-step="2"><img class="an-inline" src="assets/img/cheese-edge-600.webp" srcset="assets/img/cheese-edge-600.webp 600w, assets/img/cheese-edge-1000.webp 1000w" sizes="100vw" width="1000" height="1333" alt="Close-up of a golden, blistered cheese crust" loading="lazy" decoding="async"><span class="an-n">02</span><h2 data-i18n="an.s2h">The edge</h2><p data-i18n="an.s2p">Cheese goes right up to the sides and caramelises against the hot metal into a crunchy, lacy crown. This is the bit people fight over.</p></article>
+    <article class="an-step" data-step="3"><img class="an-inline" src="assets/img/square-plate-600.webp" srcset="assets/img/square-plate-600.webp 600w, assets/img/square-plate-1000.webp 1000w, assets/img/square-plate-1400.webp 1400w" sizes="100vw" width="1400" height="2100" alt="A square pepperoni pizza cut into squares" loading="lazy" decoding="async"><span class="an-n">03</span><h2 data-i18n="an.s3h">The sauce</h2><p data-i18n="an.s3p">Tomato goes on top, not underneath, so the base stays crisp. Then dunk it: hot honey, blue cheese, chipotle and seven more house dips.</p></article>
+  </div>
+</section>
+
+<!-- FINDER -->
+<section class="finder" id="finder">
+  <div class="finder-head">
+    <p class="kicker kicker-y reveal" data-i18n="fy.kicker">Can't decide?</p>
+    <h2 class="display reveal" data-i18n="fy.h2">Find your pie.</h2>
+    <p class="finder-sub reveal" data-i18n="fy.sub">Three quick questions. One real pizza from our menu.</p>
+  </div>
+  <div class="finder-card" id="finderCard">
+    <div class="fy-progress" aria-hidden="true"><i></i><i></i><i></i></div>
+    <form class="fy-q is-on" data-q="meat" aria-label="Question 1">
+      <p class="fy-step">1 / 3</p>
+      <h3 data-i18n="fy.q1">Meat or no meat?</h3>
+      <div class="fy-opts">
+        <button type="button" data-v="meat"><span class="emo" aria-hidden="true">🥓</span><span data-i18n="fy.q1a">Meat, please</span></button>
+        <button type="button" data-v="veg"><span class="emo" aria-hidden="true">🌿</span><span data-i18n="fy.q1b">No meat</span></button>
       </div>
-      <div class="story-img"><img src="assets/img/pizza-oven.webp" width="1400" height="933" alt="A chef working at a pizza oven in a restaurant kitchen" loading="lazy"></div>
-    </div>
-    <div class="classica">
-      <span class="tag tag-navy" data-i18n="classica.tag">Classica</span>
-      <p data-i18n="classica.p">Pizza Banda's earlier menu also had a thin, Italian-style "Classica" pizza with San Marzano tomatoes and fior di latte mozzarella. <span class="ph">[Is Classica served on Szeroka? To confirm]</span></p>
+    </form>
+    <form class="fy-q" data-q="heat" aria-label="Question 2">
+      <p class="fy-step">2 / 3</p>
+      <h3 data-i18n="fy.q2">How much heat?</h3>
+      <div class="fy-opts">
+        <button type="button" data-v="0"><span class="emo" aria-hidden="true">😌</span><span data-i18n="fy.q2a">Keep it mild</span></button>
+        <button type="button" data-v="1"><span class="emo" aria-hidden="true">🌶️</span><span data-i18n="fy.q2b">A little kick</span></button>
+        <button type="button" data-v="2"><span class="emo" aria-hidden="true">🔥</span><span data-i18n="fy.q2c">Fire</span></button>
+      </div>
+    </form>
+    <form class="fy-q" data-q="mood" aria-label="Question 3">
+      <p class="fy-step">3 / 3</p>
+      <h3 data-i18n="fy.q3">What's the mood?</h3>
+      <div class="fy-opts fy-opts-4">
+        <button type="button" data-v="classic"><span class="emo" aria-hidden="true">🍕</span><span data-i18n="fy.q3a">Classic</span></button>
+        <button type="button" data-v="cheesy"><span class="emo" aria-hidden="true">🧀</span><span data-i18n="fy.q3b">Extra cheesy</span></button>
+        <button type="button" data-v="sweet"><span class="emo" aria-hidden="true">🍯</span><span data-i18n="fy.q3c">Sweet &amp; smoky</span></button>
+        <button type="button" data-v="wild"><span class="emo" aria-hidden="true">🤘</span><span data-i18n="fy.q3d">Something wild</span></button>
+      </div>
+    </form>
+    <div class="fy-result" id="fyResult" aria-live="polite" hidden>
+      <p class="fy-step" data-i18n="fy.yours">Your pie is</p>
+      <h3 class="fy-name" id="fyName"></h3>
+      <p class="fy-price" id="fyPrice"></p>
+      <ul class="chips" id="fyChips"></ul>
+      <p class="fy-why" id="fyWhy"></p>
+      <p class="fy-alt" id="fyAlt"></p>
+      <div class="fy-actions">
+        <a class="btn btn-red" href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener"><span data-i18n="fy.order">Order it on Pyszne.pl</span><i aria-hidden="true">↗</i></a>
+        <a class="btn btn-line-cream" href="#menu" id="fyMenu" data-i18n="fy.menu">See it on the menu</a>
+        <button class="btn btn-ghost-cream" type="button" id="fyAgain" data-i18n="fy.again">Start again</button>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- MENU -->
-<section class="sec sec-navy" id="menu">
-  <div class="wrap">
-    <p class="kicker kicker-y" data-i18n="menu.kicker">The board</p>
-    <h2 data-i18n="menu.h2">Pick your pie.</h2>
-    <div class="tabs" role="tablist" aria-label="Menu">
-      <button role="tab" id="tab-pizzas" aria-selected="true" aria-controls="panel-pizzas" data-i18n="menu.tabPizzas">Detroit pizzas</button>
-      <button role="tab" id="tab-sauces" aria-selected="false" aria-controls="panel-sauces" tabindex="-1" data-i18n="menu.tabSauces">Dips &amp; sauces</button>
-      <button role="tab" id="tab-more" aria-selected="false" aria-controls="panel-more" tabindex="-1" data-i18n="menu.tabMore">Drinks &amp; more</button>
+<section class="menu" id="menu">
+  <div class="menu-head">
+    <div>
+      <p class="kicker reveal" data-i18n="menu.kicker">The board</p>
+      <h2 class="display reveal" data-i18n="menu.h2">The menu.</h2>
     </div>
-    <div class="panel" id="panel-pizzas" role="tabpanel" aria-labelledby="tab-pizzas">
-      <p class="menu-note" id="sizeNote"></p>
-      <ol class="board" id="pizzaList"></ol>
-      <p class="legend"><span class="tag tag-y" data-i18n="tag.best">Bestseller</span> <span class="tag tag-hot" data-i18n="tag.hot">Spicy</span> <span class="tag tag-veg" data-i18n="tag.veg">No meat</span></p>
-    </div>
-    <div class="panel" id="panel-sauces" role="tabpanel" aria-labelledby="tab-sauces" hidden>
-      <p class="menu-note" data-i18n="menu.sauceNote">House dips, 5 zł each. Dunk the crust, dunk the corners, dunk everything.</p>
-      <ul class="board board-grid" id="sauceList"></ul>
-    </div>
-    <div class="panel" id="panel-more" role="tabpanel" aria-labelledby="tab-more" hidden>
-      <div class="more">
-        <img src="assets/img/lemonade.webp" width="1100" height="733" alt="A tall glass of lemonade with fruit garnish" loading="lazy">
-        <div>
-          <p data-i18n="menu.morep">Besides pizza the menu has salads, lemonades, milkshakes and beer.</p>
-          <ul class="ph-list"><li class="ph" data-i18n="ph.drinks">[Drinks, salads and desserts with prices: to confirm]</li><li class="ph" data-i18n="ph.classica">[Classica pizzas: availability and prices to confirm]</li><li class="ph" data-i18n="ph.allergens">[Allergen and dietary information: to confirm]</li></ul>
-        </div>
+    <div class="menu-side reveal">
+      <p id="sizeNote" class="menu-size"></p>
+      <div class="filters" role="group" aria-label="Filter pizzas">
+        <button type="button" class="is-on" data-f="all" data-i18n="f.all">All</button>
+        <button type="button" data-f="best" data-i18n="f.best">Bestseller</button>
+        <button type="button" data-f="hot" data-i18n="f.hot">Spicy</button>
+        <button type="button" data-f="veg" data-i18n="f.veg">No meat</button>
       </div>
     </div>
-    <p class="source-note" data-i18n-html="menu.source">Prices are as listed on the <a href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener">Pyszne.pl</a> delivery listing (checked 15 Dec 2026); dips per <a href="https://glovoapp.com/en/pl/trojmiasto/stores/pizza-banda-detroit-classic-style-pizza-gdn" target="_blank" rel="noopener">Glovo</a>. In-restaurant prices may differ. <span class="ph">[Prices to confirm]</span></p>
+  </div>
+  <ol class="menu-list" id="pizzaList"></ol>
+  <p class="menu-tip" data-i18n="menu.tip">Tap a pizza to see what's on it.</p>
+
+  <div class="dips">
+    <div class="dips-head"><h3 class="h3" data-i18n="menu.dipsH">Ten house dips</h3><p data-i18n="menu.dipsP">5 zł each. Dunk the crust, dunk the corners, dunk everything.</p></div>
+    <ul class="dip-row" id="sauceList"></ul>
+  </div>
+
+  <div class="menu-more">
+    <p data-i18n="menu.morep">Besides pizza the menu has salads, lemonades, cocktails and beer.</p>
+    <p><span class="ph" data-i18n="ph.drinks">[Drinks, salads and desserts with prices: to confirm]</span> <span class="ph" data-i18n="ph.classica">[Classica: Pizza Banda's earlier menu also had thin Italian-style pizzas with San Marzano tomatoes and fior di latte. Served on Szeroka? To confirm]</span> <span class="ph" data-i18n="ph.allergens">[Allergen information: to confirm]</span></p>
+    <p class="source-note" data-i18n-html="menu.source">Prices as listed on the <a href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener">Pyszne.pl</a> delivery listing (checked 15 Dec 2026); dips per <a href="https://glovoapp.com/en/pl/trojmiasto/stores/pizza-banda-detroit-classic-style-pizza-gdn" target="_blank" rel="noopener">Glovo</a>. In-restaurant prices may differ. <span class="ph">[Prices to confirm]</span></p>
   </div>
 </section>
 
-<!-- THE PLACE -->
-<section class="sec sec-red" id="place">
-  <div class="wrap place-grid">
-    <div>
-      <p class="kicker kicker-y" data-i18n="place.kicker">The room</p>
-      <h2 data-i18n="place.h2">An American diner, a short walk from the Market Hall.</h2>
-      <p data-i18n="place.p1">Red, navy, white and black. Brick walls, Detroit posters and photographs, baseball gloves and a US flag. It is a proper diner mood in the middle of Gdańsk Old Town, with a small outdoor garden out front.</p>
-      <p data-i18n="place.p2">Come for lunch, a late dinner, or a pizza and a beer with friends. Can't stay? Order it to go or have it delivered.</p>
-      <p class="source-note small" data-i18n-html="place.src">Interior as described by <a href="https://www.trojmiasto.pl/kulinaria/Nowe-lokale-kuchnia-kaszubska-pizza-kawa-i-kolacze-n225792.html" target="_blank" rel="noopener">Trojmiasto.pl</a>, Sept 2026. <span class="ph">[Own photos of the interior to add]</span></p>
+<!-- ROOM -->
+<section class="room" id="room">
+  <div class="room-media" aria-hidden="true"><img class="parallax" src="assets/img/chef-square-600.webp" srcset="assets/img/chef-square-600.webp 600w, assets/img/chef-square-1000.webp 1000w, assets/img/chef-square-1400.webp 1400w" sizes="100vw" width="1400" height="2100" alt="" loading="lazy" decoding="async" data-speed="0.18"></div>
+  <div class="room-inner">
+    <p class="kicker kicker-y reveal" data-i18n="room.kicker">The room</p>
+    <h2 class="display reveal" data-i18n="room.h2">A Detroit diner, a few steps from the Market Hall.</h2>
+    <div class="room-cols">
+      <p class="reveal" data-i18n="room.p1">Red, navy, white and black. Brick walls, Detroit posters and photographs, baseball gloves and a US flag, plus a little garden out front. Lunch, a late dinner, a pizza and a beer with friends: this is the place.</p>
+      <p class="reveal" data-i18n="room.p2">Pizza Banda started in February 2025 as a small Detroit-style kitchen on Cedrowa street and moved to Szeroka in 2026. The team trained in the USA, and Milly's pizza is named after a Chicago spot they learned at.</p>
     </div>
-    <div class="place-img"><img src="assets/img/pizza-on-table.webp" width="1400" height="933" alt="A large pizza on a wooden table with friends sharing" loading="lazy"><span class="credit-pill" data-i18n="place.credit">Stock photo, not the restaurant</span></div>
+    <p class="source-note reveal" data-i18n-html="room.src">Interior as described by <a href="https://www.trojmiasto.pl/kulinaria/Nowe-lokale-kuchnia-kaszubska-pizza-kawa-i-kolacze-n225792.html" target="_blank" rel="noopener">Trojmiasto.pl</a>, Sept 2026. <span class="ph">[Story to confirm · own interior photos to add]</span></p>
   </div>
+  <p class="photo-credit" data-i18n="credit.room">Illustrative photo · Anna Shvets / Pexels</p>
 </section>
 
 <!-- GALLERY -->
-<section class="sec sec-cream" id="gallery">
-  <div class="wrap">
-    <p class="kicker" data-i18n="gal.kicker">Pizza mood board</p>
-    <h2 data-i18n="gal.h2">Look at those edges.</h2>
-    <p class="muted" data-i18n="gal.note">Illustrative free stock photography (Unsplash licence), not photos of Pizza Banda's own pizzas. <span class="ph">[Own photos to add]</span></p>
-    <div class="gallery" id="galleryGrid"></div>
+<section class="gallery-sec" id="gallery">
+  <div class="gal-head">
+    <h2 class="display reveal" data-i18n="gal.h2">Square is the new round.</h2>
+    <p class="gal-note reveal" data-i18n="gal.note">Illustrative stock photos (Pexels and Unsplash licences), not Pizza Banda's own pizzas. <span class="ph">[Own photos to add]</span></p>
   </div>
+  <div class="gal-track" id="galleryGrid" tabindex="0" aria-label="Photo gallery, scroll sideways"></div>
 </section>
 
-<!-- REVIEWS -->
-<section class="sec sec-navy" id="reviews">
-  <div class="wrap">
-    <p class="kicker kicker-y" data-i18n="rev.kicker">What people say</p>
-    <h2 data-i18n="rev.h2">Public ratings.</h2>
-    <div class="ratings">
-      <a class="rate" href="https://ru.restaurantguru.com/Pizza-Banda-Gdansk" target="_blank" rel="noopener"><span class="rate-n">4.4<small>/5</small></span><span class="rate-s">★★★★☆</span><span class="rate-l"><b>Google</b> · 324 <span data-i18n="rev.reviews">reviews</span></span><span class="rate-src" data-i18n="rev.viaRG">via Restaurant Guru, updated Oct 2026</span></a>
-      <a class="rate" href="https://www.trojmiasto.pl/Pizza-Banda-o99514.html" target="_blank" rel="noopener"><span class="rate-n">6.0<small>/6</small></span><span class="rate-s">★★★★★★</span><span class="rate-l"><b>Trojmiasto.pl</b> · 8 <span data-i18n="rev.ratings">ratings</span></span><span class="rate-src" data-i18n="rev.viaTM">Local city portal, read 15 Dec 2026</span></a>
-      <div class="rate rate-ph"><span class="rate-n">?</span><span class="rate-l"><b>Tripadvisor</b></span><span class="rate-src ph" data-i18n="rev.taPh">[No Pizza Banda listing found yet]</span></div>
-    </div>
-    <h3 class="mini" data-i18n="rev.themesH">What reviewers keep mentioning</h3>
-    <ul class="themes-list">
-      <li data-i18n="rev.t1">Visitors from Detroit say it tastes authentic.</li>
-      <li data-i18n="rev.t2">The dips, especially blue cheese, get lots of love.</li>
-      <li data-i18n="rev.t3">Locals call it a new, different kind of pizza for Gdańsk.</li>
-      <li data-i18n="rev.t4">Friendly service and good value.</li>
-    </ul>
-    <p class="source-note small" data-i18n="rev.paraphrase">Paraphrased from public Google and Trojmiasto.pl reviews. Ratings change, so tap a card to see the live source.</p>
+<!-- RATINGS -->
+<section class="ratings" id="reviews">
+  <p class="kicker reveal" data-i18n="rev.kicker">Public ratings</p>
+  <div class="rate-row">
+    <a class="rate reveal" href="https://ru.restaurantguru.com/Pizza-Banda-Gdansk" target="_blank" rel="noopener"><span class="rate-n"><b data-count="4.4">4.4</b><small>/5</small></span><span class="rate-l">Google · 324 <span data-i18n="rev.reviews">reviews</span></span><span class="rate-s" data-i18n="rev.viaRG">via Restaurant Guru, Oct 2026</span></a>
+    <a class="rate reveal" href="https://www.trojmiasto.pl/Pizza-Banda-o99514.html" target="_blank" rel="noopener"><span class="rate-n"><b data-count="6.0">6.0</b><small>/6</small></span><span class="rate-l">Trojmiasto.pl · 8 <span data-i18n="rev.ratings">ratings</span></span><span class="rate-s" data-i18n="rev.viaTM">read 15 Dec 2026</span></a>
+    <div class="rate reveal"><span class="rate-n rate-q">?</span><span class="rate-l">Tripadvisor</span><span class="rate-s ph" data-i18n="rev.taPh">[No listing found yet]</span></div>
   </div>
+  <ul class="said">
+    <li class="reveal" data-i18n="rev.t1">Visitors from Detroit say it tastes authentic.</li>
+    <li class="reveal" data-i18n="rev.t2">The dips, especially blue cheese, get a lot of love.</li>
+    <li class="reveal" data-i18n="rev.t3">Locals call it a new, different kind of pizza for Gdańsk.</li>
+  </ul>
+  <p class="source-note" data-i18n="rev.paraphrase">Themes paraphrased from public Google and Trojmiasto.pl reviews. Tap a rating to see the live source.</p>
 </section>
 
 <!-- ORDER -->
-<section class="sec sec-yellow" id="order">
-  <div class="wrap order">
-    <div>
-      <p class="kicker" data-i18n="order.kicker">Not staying?</p>
-      <h2 data-i18n="order.h2">Get the Banda delivered.</h2>
-      <p data-i18n="order.p">Order Pizza Banda through a delivery app or call us for pick-up.</p>
-    </div>
+<section class="order" id="order">
+  <h2 class="order-big"><span data-i18n="order.big">Hungry?</span></h2>
+  <div class="order-row">
+    <p data-i18n="order.p">Get the Banda delivered, or call for pick-up.</p>
     <div class="order-btns">
-      <a class="btn btn-navy" href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener">Pyszne.pl</a>
-      <a class="btn btn-navy" href="https://glovoapp.com/en/pl/trojmiasto/stores/pizza-banda-detroit-classic-style-pizza-gdn" target="_blank" rel="noopener">Glovo</a>
-      <a class="btn btn-red" href="tel:+48729776193">☎ +48 729 776 193</a>
+      <a class="btn btn-ink btn-lg" href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener">Pyszne.pl <i aria-hidden="true">↗</i></a>
+      <a class="btn btn-ink btn-lg" href="https://glovoapp.com/en/pl/trojmiasto/stores/pizza-banda-detroit-classic-style-pizza-gdn" target="_blank" rel="noopener">Glovo <i aria-hidden="true">↗</i></a>
+      <a class="btn btn-cream btn-lg" href="tel:+48729776193">+48 729 776 193</a>
     </div>
   </div>
 </section>
 
 <!-- VISIT -->
-<section class="sec sec-cream" id="visit">
-  <div class="wrap visit">
-    <div class="visit-info">
-      <p class="kicker" data-i18n="visit.kicker">Find us</p>
-      <h2 data-i18n="visit.h2">Szeroka street, Old Town.</h2>
-      <address>
-        <b>Pizza Banda</b><br>ul. Szeroka 121/122<br>80-835 Gdańsk, Poland
-      </address>
-      <dl class="facts">
-        <div><dt data-i18n="visit.phone">Phone</dt><dd><a href="tel:+48729776193">+48 729 776 193</a></dd></div>
-        <div><dt data-i18n="visit.hours">Opening hours</dt><dd><span data-i18n="visit.hoursv">Mon–Sun 12:00–22:00</span> <span class="ph" data-i18n="ph.hours">[Hours to confirm]</span></dd></div>
-        <div><dt data-i18n="visit.email">Email</dt><dd class="ph" data-i18n="ph.email">[Email to confirm]</dd></div>
-        <div><dt data-i18n="visit.social">Social</dt><dd><a href="https://www.instagram.com/pizza.banda/" target="_blank" rel="noopener">Instagram @pizza.banda</a> · <a href="https://www.facebook.com/pizzabanda" target="_blank" rel="noopener">Facebook</a></dd></div>
-      </dl>
-      <div class="cta-row">
-        <a class="btn btn-red" href="tel:+48729776193"><span aria-hidden="true">☎</span> <span data-i18n="cta.call">Call</span></a>
-        <a class="btn btn-navy" href="https://www.google.com/maps/dir/?api=1&destination=Pizza+Banda,+Szeroka+121/122,+80-835+Gda%C5%84sk" target="_blank" rel="noopener"><span aria-hidden="true">➜</span> <span data-i18n="cta.directions">Directions</span></a>
-        <a class="btn btn-line" href="https://maps.google.com/maps?q=Pizza+Banda,+Szeroka+121/122,+80-835+Gda%C5%84sk&ftid=0x46fd75f8fd91a68d:0xd36db0068976e569" target="_blank" rel="noopener" data-i18n="visit.gmaps">Open in Google Maps</a>
-      </div>
+<section class="visit" id="visit">
+  <div class="visit-info">
+    <p class="kicker reveal" data-i18n="visit.kicker">Find us</p>
+    <h2 class="display reveal">Szeroka<br>121/122</h2>
+    <p class="visit-addr reveal">80-835 Gdańsk · <span data-i18n="visit.old">Old Town, next to the Market Hall</span></p>
+    <dl class="facts reveal">
+      <div><dt data-i18n="visit.hours">Hours</dt><dd><span data-i18n="visit.hoursv">Mon–Sun 12:00–22:00</span> <span class="ph" data-i18n="ph.hours">[Hours to confirm]</span></dd></div>
+      <div><dt data-i18n="visit.phone">Phone</dt><dd><a href="tel:+48729776193">+48 729 776 193</a></dd></div>
+      <div><dt data-i18n="visit.email">Email</dt><dd><span class="ph" data-i18n="ph.email">[Email to confirm]</span></dd></div>
+      <div><dt data-i18n="visit.social">Social</dt><dd><a href="https://www.instagram.com/pizza.banda/" target="_blank" rel="noopener">Instagram @pizza.banda</a> · <a href="https://www.facebook.com/pizzabanda" target="_blank" rel="noopener">Facebook</a></dd></div>
+    </dl>
+    <div class="visit-ctas reveal">
+      <a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&destination=Pizza+Banda,+Szeroka+121/122,+80-835+Gda%C5%84sk" target="_blank" rel="noopener"><span data-i18n="cta.directions">Directions</span><i aria-hidden="true">↗</i></a>
+      <a class="btn btn-line" href="https://maps.google.com/maps?q=Pizza+Banda,+Szeroka+121/122,+80-835+Gda%C5%84sk&ftid=0x46fd75f8fd91a68d:0xd36db0068976e569" target="_blank" rel="noopener" data-i18n="visit.gmaps">Open in Google Maps</a>
     </div>
-    <div class="map"><iframe title="Map: Pizza Banda, Szeroka 121/122, Gdańsk" src="https://www.google.com/maps?q=Pizza+Banda,+Szeroka+121/122,+80-835+Gda%C5%84sk&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   </div>
+  <div class="map" id="map" data-src="https://www.google.com/maps?q=Pizza+Banda,+Szeroka+121/122,+80-835+Gda%C5%84sk&amp;output=embed"><span class="map-ph" data-i18n="visit.mapLoading">Loading map…</span></div>
 </section>
 </main>
 
 <footer class="footer">
-  <div class="wrap foot">
-    <div><b class="foot-logo">PIZZA BANDA</b><p data-i18n="foot.tag">Detroit-style pizza · Gdańsk Old Town</p></div>
-    <div class="foot-links"><a href="https://www.instagram.com/pizza.banda/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/pizzabanda" target="_blank" rel="noopener">Facebook</a><a href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener">Pyszne.pl</a><a href="https://glovoapp.com/en/pl/trojmiasto/stores/pizza-banda-detroit-classic-style-pizza-gdn" target="_blank" rel="noopener">Glovo</a></div>
-    <p class="fine" data-i18n-html="foot.fine">Draft website concept. Photos are free stock images from <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a> (see credits in the gallery). Facts sourced from public listings; items marked [ ] still need confirming.</p>
+  <p class="foot-mark" aria-hidden="true">PIZZA BANDA</p>
+  <div class="foot-row">
+    <p data-i18n="foot.tag">Detroit-style pizza · ul. Szeroka 121/122 · Gdańsk</p>
+    <nav class="foot-links" aria-label="Links"><a href="https://www.instagram.com/pizza.banda/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/pizzabanda" target="_blank" rel="noopener">Facebook</a><a href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener">Pyszne.pl</a><a href="https://glovoapp.com/en/pl/trojmiasto/stores/pizza-banda-detroit-classic-style-pizza-gdn" target="_blank" rel="noopener">Glovo</a></nav>
   </div>
+  <p class="fine" data-i18n-html="foot.fine">Draft website concept. Photos are illustrative free stock images from Pexels and Unsplash, credited on each photo; full list in SOURCES.md on GitHub. Facts come from public listings; items in [ ] still need confirming.</p>
 </footer>
 
-<div class="mbar" aria-label="Quick actions">
-  <a href="tel:+48729776193">☎ <span data-i18n="cta.call">Call</span></a>
-  <a href="https://www.google.com/maps/dir/?api=1&destination=Pizza+Banda,+Szeroka+121/122,+80-835+Gda%C5%84sk" target="_blank" rel="noopener">➜ <span data-i18n="cta.directions">Directions</span></a>
-</div>
+<a class="fab" id="fab" href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener"><span data-i18n="cta.order">Order</span> <i aria-hidden="true">↗</i></a>
+<nav class="appbar" aria-label="Quick actions">
+  <a href="tel:+48729776193"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span data-i18n="cta.call">Call</span></a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=Pizza+Banda,+Szeroka+121/122,+80-835+Gda%C5%84sk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span data-i18n="cta.directions">Directions</span></a>
+  <a href="#finder"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM7 7v4h4V7zm6 0v4h4V7zm-6 6v4h4v-4zm6 0v4h4v-4z"/></svg><span data-i18n="nav.finderShort">Pie finder</span></a>
+  <a class="appbar-order" href="https://www.pyszne.pl/menu/pizza-banda-gdansk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10l1 4H6zm-1 6h12l-1.2 9.2a1 1 0 0 1-1 .8H8.2a1 1 0 0 1-1-.8z"/></svg><span data-i18n="cta.order">Order</span></a>
+</nav>
 
 <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
   <button class="lb-close" type="button" aria-label="Close">✕</button>
@@ -231,8 +283,8 @@
   <button class="lb-next" type="button" aria-label="Next">›</button>
 </dialog>
 
-<script src="js/i18n.js"></script>
-<script src="js/main.js"></script>
-<script src="js/themes.js"></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/themes.js" defer></script>
 </body>
 </html>

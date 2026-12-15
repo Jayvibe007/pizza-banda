@@ -1,5 +1,5 @@
 {
- "_comment": "Menu data. Prices are the Pyszne.pl delivery-app listing for Pizza Banda, Szeroka 121/122 (read 15 Dec 2026); sauces 5 PLN per Glovo listing. In-restaurant prices to be confirmed by the owner. Descriptions are original wording based on the ingredient lists.",
+ "_comment": "Menu data. Prices are the Pyszne.pl delivery-app listing for Pizza Banda, Szeroka 121/122 (read 15 Dec 2026); sauces 5 PLN per Glovo listing. In-restaurant prices to be confirmed by the owner. Descriptions are original wording based on the ingredient lists. Toppings lists come from the Pyszne.pl ingredient lists. heat (0 mild, 1 some heat, 2 very hot), meat and moods are used by the 'Find your pie' picker and are derived from those ingredients.",
  "currency": "zł",
  "sizeNote": {
   "en": "Each Detroit pizza is about 25 × 20 cm.",
@@ -15,6 +15,30 @@
    },
    "tags": [
     "best"
+   ],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "marinara",
+     "pepperoni",
+     "parmesan",
+     "oregano",
+     "hot honey"
+    ],
+    "pl": [
+     "mix serów",
+     "marinara",
+     "pepperoni",
+     "parmezan",
+     "oregano",
+     "hot honey"
+    ]
+   },
+   "heat": 1,
+   "meat": true,
+   "moods": [
+    "classic",
+    "sweet"
    ]
   },
   {
@@ -24,7 +48,30 @@
     "en": "The American classic: house BBQ sauce, bacon, sweet corn, pickled red onion and mild pepperoni peppers.",
     "pl": "Amerykański klasyk: nasz sos BBQ, bekon, kukurydza, marynowana czerwona cebula i łagodna papryka pepperoni."
    },
-   "tags": []
+   "tags": [],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "house BBQ sauce",
+     "bacon",
+     "sweet corn",
+     "pickled red onion",
+     "mild pepperoni peppers"
+    ],
+    "pl": [
+     "mix serów",
+     "sos BBQ",
+     "bekon",
+     "kukurydza",
+     "marynowana czerwona cebula",
+     "łagodna papryka pepperoni"
+    ]
+   },
+   "heat": 0,
+   "meat": true,
+   "moods": [
+    "sweet"
+   ]
   },
   {
    "name": "Margi",
@@ -35,6 +82,26 @@
    },
    "tags": [
     "veg"
+   ],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "marinara",
+     "oregano",
+     "fresh basil"
+    ],
+    "pl": [
+     "mix serów",
+     "marinara",
+     "oregano",
+     "świeża bazylia"
+    ]
+   },
+   "heat": 0,
+   "meat": false,
+   "moods": [
+    "classic",
+    "cheesy"
    ]
   },
   {
@@ -46,6 +113,29 @@
    },
    "tags": [
     "veg"
+   ],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "marinara",
+     "onion",
+     "olives",
+     "pepper",
+     "basil"
+    ],
+    "pl": [
+     "mix serów",
+     "marinara",
+     "cebula",
+     "oliwki",
+     "papryka",
+     "bazylia"
+    ]
+   },
+   "heat": 0,
+   "meat": false,
+   "moods": [
+    "classic"
    ]
   },
   {
@@ -57,6 +147,27 @@
    },
    "tags": [
     "veg"
+   ],
+   "toppings": {
+    "en": [
+     "cheddar",
+     "mozzarella",
+     "blue cheese",
+     "parmesan",
+     "oregano"
+    ],
+    "pl": [
+     "cheddar",
+     "mozzarella",
+     "lazur",
+     "parmezan",
+     "oregano"
+    ]
+   },
+   "heat": 0,
+   "meat": false,
+   "moods": [
+    "cheesy"
    ]
   },
   {
@@ -68,6 +179,30 @@
    },
    "tags": [
     "veg"
+   ],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "potato",
+     "garlic",
+     "whipped ricotta",
+     "black pepper",
+     "rosemary"
+    ],
+    "pl": [
+     "mix serów",
+     "ziemniak",
+     "czosnek",
+     "ubita ricotta",
+     "pieprz",
+     "rozmaryn"
+    ]
+   },
+   "heat": 0,
+   "meat": false,
+   "moods": [
+    "cheesy",
+    "wild"
    ]
   },
   {
@@ -79,6 +214,29 @@
    },
    "tags": [
     "hot"
+   ],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "marinara",
+     "mushroom filling",
+     "’nduja",
+     "spinach",
+     "chives"
+    ],
+    "pl": [
+     "mix serów",
+     "marinara",
+     "farsz pieczarkowy",
+     "’nduja",
+     "szpinak",
+     "szczypiorek"
+    ]
+   },
+   "heat": 1,
+   "meat": true,
+   "moods": [
+    "wild"
    ]
   },
   {
@@ -88,7 +246,29 @@
     "en": "Inspired by the Chicago spot the team trained at: pepperoni, pesto and mild peppadew peppers on marinara.",
     "pl": "Inspirowana chicagowskim lokalem, w którym szkolił się zespół: pepperoni, pesto i łagodne papryczki peppadew na marinarze."
    },
-   "tags": []
+   "tags": [],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "marinara",
+     "pepperoni",
+     "pesto",
+     "mild peppadew peppers"
+    ],
+    "pl": [
+     "mix serów",
+     "marinara",
+     "pepperoni",
+     "pesto",
+     "łagodne papryczki peppadew"
+    ]
+   },
+   "heat": 0,
+   "meat": true,
+   "moods": [
+    "classic",
+    "wild"
+   ]
   },
   {
    "name": "Buffalo",
@@ -99,6 +279,27 @@
    },
    "tags": [
     "hot"
+   ],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "pulled chicken",
+     "hot buffalo sauce",
+     "pickled onion",
+     "blue-cheese dressing"
+    ],
+    "pl": [
+     "mix serów",
+     "szarpany kurczak",
+     "ostry sos buffalo",
+     "marynowana cebulka",
+     "dressing blue cheese"
+    ]
+   },
+   "heat": 1,
+   "meat": true,
+   "moods": [
+    "wild"
    ]
   },
   {
@@ -108,7 +309,28 @@
     "en": "Pepperoni sausage, mild pepperoni peppers and fresh green pepper on marinara.",
     "pl": "Kiełbasa pepperoni, łagodna papryka pepperoni i świeża zielona papryka na marinarze."
    },
-   "tags": []
+   "tags": [],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "marinara",
+     "pepperoni sausage",
+     "mild pepperoni peppers",
+     "green pepper"
+    ],
+    "pl": [
+     "mix serów",
+     "marinara",
+     "kiełbasa pepperoni",
+     "łagodna papryka pepperoni",
+     "zielona papryka"
+    ]
+   },
+   "heat": 0,
+   "meat": true,
+   "moods": [
+    "classic"
+   ]
   },
   {
    "name": "Hawaiian",
@@ -117,7 +339,30 @@
     "en": "Pineapple, bacon, fresh jalapeño and chives on marinara.",
     "pl": "Ananas, bekon, świeże jalapeño i szczypiorek na marinarze."
    },
-   "tags": []
+   "tags": [],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "marinara",
+     "pineapple",
+     "bacon",
+     "fresh jalapeño",
+     "chives"
+    ],
+    "pl": [
+     "mix serów",
+     "marinara",
+     "ananas",
+     "bekon",
+     "świeże jalapeño",
+     "szczypiorek"
+    ]
+   },
+   "heat": 1,
+   "meat": true,
+   "moods": [
+    "sweet"
+   ]
   },
   {
    "name": "Cubano",
@@ -126,7 +371,29 @@
     "en": "A pizza take on the Cuban sandwich: pulled pork in mojo, ham, pickles and honey-mustard sauce.",
     "pl": "Pizzowa wersja kubańskiej kanapki: szarpana wieprzowina w mojo, szynka, pikle i sos miodowo-musztardowy."
    },
-   "tags": []
+   "tags": [],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "pulled pork in mojo",
+     "ham",
+     "pickles",
+     "honey-mustard sauce"
+    ],
+    "pl": [
+     "mix serów",
+     "szarpana wieprzowina w mojo",
+     "szynka",
+     "pikle",
+     "sos miodowo-musztardowy"
+    ]
+   },
+   "heat": 0,
+   "meat": true,
+   "moods": [
+    "wild",
+    "sweet"
+   ]
   },
   {
    "name": "Hellboy",
@@ -137,6 +404,29 @@
    },
    "tags": [
     "hot"
+   ],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "pepperoni",
+     "jalapeño",
+     "pepperoncino",
+     "mango-Carolina sauce",
+     "hot pepperoni peppers"
+    ],
+    "pl": [
+     "mix serów",
+     "pepperoni",
+     "jalapeño",
+     "pepperoncino",
+     "sos mango-carolina",
+     "ostra papryka pepperoni"
+    ]
+   },
+   "heat": 2,
+   "meat": true,
+   "moods": [
+    "wild"
    ]
   },
   {
@@ -146,7 +436,32 @@
     "en": "Burger on a pizza: ground beef, white onion, pickles, secret sauce, sesame and crisp iceberg.",
     "pl": "Burger na pizzy: mielona wołowina, biała cebula, pikle, sekretny sos, sezam i chrupiąca sałata lodowa."
    },
-   "tags": []
+   "tags": [],
+   "toppings": {
+    "en": [
+     "cheese mix",
+     "ground beef",
+     "white onion",
+     "pickles",
+     "secret sauce",
+     "sesame",
+     "iceberg lettuce"
+    ],
+    "pl": [
+     "mix serów",
+     "mielona wołowina",
+     "biała cebula",
+     "pikle",
+     "sekretny sos",
+     "sezam",
+     "sałata lodowa"
+    ]
+   },
+   "heat": 0,
+   "meat": true,
+   "moods": [
+    "wild"
+   ]
   }
  ],
  "sauces": [
