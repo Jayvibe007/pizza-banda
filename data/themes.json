@@ -1,0 +1,123 @@
+{
+ "_comment": "Seasonal theming. Dates are evaluated in Europe/Warsaw (MM-DD, ranges may cross New Year). easter:true uses computed Easter Sunday with easterFrom/easterTo offsets in days. Several themes can be active at once. Preview with ?theme=winter,christmas  or ?theme=none. Set enabled:false to switch everything off. Holiday opening hours are NOT invented: banners point to [to confirm].",
+ "enabled": true,
+ "themes": [
+  {
+   "id": "winter",
+   "from": "12-01",
+   "to": "02-28",
+   "effects": [
+    "snow"
+   ]
+  },
+  {
+   "id": "christmas",
+   "from": "12-01",
+   "to": "12-26",
+   "effects": [
+    "lights"
+   ],
+   "banner": {
+    "title": {
+     "en": "Merry Christmas from the Banda 🎄",
+     "pl": "Wesołych Świąt od Bandy 🎄"
+    },
+    "text": {
+     "en": "Wigilia is 24 Dec, Christmas Day 25 Dec, Boxing Day 26 Dec. Holiday opening hours: [to confirm]. Check Instagram and Facebook.",
+     "pl": "Wigilia 24 grudnia, pierwszy dzień Świąt 25 grudnia, drugi dzień Świąt 26 grudnia. Godziny otwarcia w święta: [do potwierdzenia]. Sprawdź Instagram i Facebook."
+    }
+   }
+  },
+  {
+   "id": "newyear",
+   "from": "12-27",
+   "to": "01-01",
+   "effects": [
+    "confetti"
+   ],
+   "banner": {
+    "title": {
+     "en": "Happy New Year · Sylwester 🎆",
+     "pl": "Szczęśliwego Nowego Roku · Sylwester 🎆"
+    },
+    "text": {
+     "en": "New Year's Eve plans and opening hours: [to confirm].",
+     "pl": "Plany sylwestrowe i godziny otwarcia: [do potwierdzenia]."
+    }
+   }
+  },
+  {
+   "id": "valentine",
+   "from": "02-14",
+   "to": "02-14",
+   "effects": [
+    "hearts"
+   ],
+   "banner": {
+    "title": {
+     "en": "Happy Valentine's Day 💘",
+     "pl": "Szczęśliwych Walentynek 💘"
+    },
+    "text": {
+     "en": "Share a pizza with someone you love. It's built for sharing.",
+     "pl": "Podziel się pizzą z kimś, kogo kochasz. Jest stworzona do dzielenia."
+    }
+   }
+  },
+  {
+   "id": "easter",
+   "easter": true,
+   "easterFrom": -2,
+   "easterTo": 1,
+   "effects": [
+    "eggs"
+   ],
+   "banner": {
+    "title": {
+     "en": "Happy Easter · Wesołych Świąt Wielkanocnych 🐣",
+     "pl": "Wesołych Świąt Wielkanocnych 🐣"
+    },
+    "text": {
+     "en": "Easter opening hours: [to confirm]. Check Instagram and Facebook.",
+     "pl": "Godziny otwarcia w Wielkanoc: [do potwierdzenia]. Sprawdź Instagram i Facebook."
+    }
+   }
+  },
+  {
+   "id": "halloween",
+   "from": "10-25",
+   "to": "10-31",
+   "effects": [
+    "pumpkins"
+   ],
+   "banner": {
+    "title": {
+     "en": "Happy Halloween 🎃",
+     "pl": "Happy Halloween 🎃"
+    },
+    "text": {
+     "en": "Hellboy pizza season. Brave enough?",
+     "pl": "Sezon na pizzę Hellboy. Odważysz się?"
+    }
+   }
+  },
+  {
+   "id": "independence",
+   "from": "11-10",
+   "to": "11-11",
+   "effects": [
+    "flags"
+   ],
+   "banner": {
+    "title": {
+     "en": "Happy Independence Day · 11 November 🇵🇱",
+     "pl": "Wesołego Święta Niepodległości · 11 listopada 🇵🇱"
+    },
+    "text": {
+     "en": "Opening hours on 11 November: [to confirm].",
+     "pl": "Godziny otwarcia 11 listopada: [do potwierdzenia]."
+    }
+   }
+  }
+ ]
+}

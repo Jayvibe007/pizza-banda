@@ -1,0 +1,264 @@
+{
+ "_comment": "Menu data. Prices are the Pyszne.pl delivery-app listing for Pizza Banda, Szeroka 121/122 (read 15 Dec 2026); sauces 5 PLN per Glovo listing. In-restaurant prices to be confirmed by the owner. Descriptions are original wording based on the ingredient lists.",
+ "currency": "zł",
+ "sizeNote": {
+  "en": "Each Detroit pizza is about 25 × 20 cm.",
+  "pl": "Każda pizza Detroit ma ok. 25 × 20 cm."
+ },
+ "pizzas": [
+  {
+   "name": "Classic Detroit",
+   "price": 55,
+   "desc": {
+    "en": "Our bestseller. Pepperoni, parmesan and oregano on marinara, finished with a hot-honey drizzle.",
+    "pl": "Nasz bestseller. Pepperoni, parmezan i oregano na marinarze, na koniec polane hot honey."
+   },
+   "tags": [
+    "best"
+   ]
+  },
+  {
+   "name": "Banda Detroit",
+   "price": 55,
+   "desc": {
+    "en": "The American classic: house BBQ sauce, bacon, sweet corn, pickled red onion and mild pepperoni peppers.",
+    "pl": "Amerykański klasyk: nasz sos BBQ, bekon, kukurydza, marynowana czerwona cebula i łagodna papryka pepperoni."
+   },
+   "tags": []
+  },
+  {
+   "name": "Margi",
+   "price": 46,
+   "desc": {
+    "en": "The simple one. Cheese mix, marinara, oregano and fresh basil.",
+    "pl": "Ta prosta. Mix serów, marinara, oregano i świeża bazylia."
+   },
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Veggie Reggie",
+   "price": 48,
+   "desc": {
+    "en": "Marinara and cheese with onion, olives, pepper and basil.",
+    "pl": "Marinara i ser z cebulą, oliwkami, papryką i bazylią."
+   },
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Serowa",
+   "price": 54,
+   "desc": {
+    "en": "For cheese lovers: cheddar, mozzarella, blue cheese and parmesan, with oregano.",
+    "pl": "Dla serowych: cheddar, mozzarella, lazur i parmezan, z oregano."
+   },
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Salt & Pepper",
+   "price": 53,
+   "desc": {
+    "en": "Cheese mix, potato, garlic, whipped ricotta, black pepper and rosemary. No tomato.",
+    "pl": "Mix serów, ziemniak, czosnek, ubita ricotta, pieprz i rozmaryn. Bez pomidorów."
+   },
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Magiczne Grzybki",
+   "price": 53,
+   "desc": {
+    "en": "Mushroom filling, spicy ’nduja, spinach and chives on marinara.",
+    "pl": "Pieczarkowy farsz, pikantna ’nduja, szpinak i szczypiorek na marinarze."
+   },
+   "tags": [
+    "hot"
+   ]
+  },
+  {
+   "name": "Milly’s Pizza",
+   "price": 56,
+   "desc": {
+    "en": "Inspired by the Chicago spot the team trained at: pepperoni, pesto and mild peppadew peppers on marinara.",
+    "pl": "Inspirowana chicagowskim lokalem, w którym szkolił się zespół: pepperoni, pesto i łagodne papryczki peppadew na marinarze."
+   },
+   "tags": []
+  },
+  {
+   "name": "Buffalo",
+   "price": 56,
+   "desc": {
+    "en": "Pulled chicken, hot buffalo sauce, pickled onion and a blue-cheese dressing.",
+    "pl": "Szarpany kurczak, ostry sos buffalo, marynowana cebulka i dressing blue cheese."
+   },
+   "tags": [
+    "hot"
+   ]
+  },
+  {
+   "name": "New Yorker",
+   "price": 53,
+   "desc": {
+    "en": "Pepperoni sausage, mild pepperoni peppers and fresh green pepper on marinara.",
+    "pl": "Kiełbasa pepperoni, łagodna papryka pepperoni i świeża zielona papryka na marinarze."
+   },
+   "tags": []
+  },
+  {
+   "name": "Hawaiian",
+   "price": 54,
+   "desc": {
+    "en": "Pineapple, bacon, fresh jalapeño and chives on marinara.",
+    "pl": "Ananas, bekon, świeże jalapeño i szczypiorek na marinarze."
+   },
+   "tags": []
+  },
+  {
+   "name": "Cubano",
+   "price": 56,
+   "desc": {
+    "en": "A pizza take on the Cuban sandwich: pulled pork in mojo, ham, pickles and honey-mustard sauce.",
+    "pl": "Pizzowa wersja kubańskiej kanapki: szarpana wieprzowina w mojo, szynka, pikle i sos miodowo-musztardowy."
+   },
+   "tags": []
+  },
+  {
+   "name": "Hellboy",
+   "price": 56,
+   "desc": {
+    "en": "Pepperoni, jalapeño, pepperoncino, hot peppers and a mango-Carolina sauce. Bring water.",
+    "pl": "Pepperoni, jalapeño, pepperoncino, ostra papryka i sos mango-carolina. Zamów też wodę."
+   },
+   "tags": [
+    "hot"
+   ]
+  },
+  {
+   "name": "Big Mack",
+   "price": 59,
+   "desc": {
+    "en": "Burger on a pizza: ground beef, white onion, pickles, secret sauce, sesame and crisp iceberg.",
+    "pl": "Burger na pizzy: mielona wołowina, biała cebula, pikle, sekretny sos, sezam i chrupiąca sałata lodowa."
+   },
+   "tags": []
+  }
+ ],
+ "sauces": [
+  {
+   "name": {
+    "en": "Hot Honey",
+    "pl": "Hot Honey"
+   },
+   "price": 5,
+   "desc": {
+    "en": "Sweet heat. Made for the crust edge.",
+    "pl": "Słodko-ostry. Idealny do chrupiącego brzegu."
+   }
+  },
+  {
+   "name": {
+    "en": "Sweet Home Alabama",
+    "pl": "Sweet Home Alabama"
+   },
+   "price": 5,
+   "desc": {
+    "en": "Sweet garlic with a hint of cinnamon.",
+    "pl": "Słodki czosnek z nutą cynamonu."
+   }
+  },
+  {
+   "name": {
+    "en": "Blue Cheese",
+    "pl": "Blue Cheese"
+   },
+   "price": 5,
+   "desc": {
+    "en": "Tangy, creamy, and the one people rave about.",
+    "pl": "Wyrazisty, kremowy i najczęściej chwalony."
+   }
+  },
+  {
+   "name": {
+    "en": "Jalapeño Dill Ranch",
+    "pl": "Jalapeño Dill Ranch"
+   },
+   "price": 5,
+   "desc": {
+    "en": "Cool ranch with a gentle jalapeño kick.",
+    "pl": "Chłodny ranch z lekkim jalapeño."
+   }
+  },
+  {
+   "name": {
+    "en": "Chipotle Southwest",
+    "pl": "Chipotle Southwest"
+   },
+   "price": 5,
+   "desc": {
+    "en": "Smoky and creamy.",
+    "pl": "Wędzony i kremowy."
+   }
+  },
+  {
+   "name": {
+    "en": "Buffalo",
+    "pl": "Buffalo"
+   },
+   "price": 5,
+   "desc": {
+    "en": "Classic hot-wing sauce.",
+    "pl": "Klasyczny ostry sos buffalo."
+   }
+  },
+  {
+   "name": {
+    "en": "Tomato",
+    "pl": "Pomidorowy"
+   },
+   "price": 5,
+   "desc": {
+    "en": "Plain tomato sauce for dunking.",
+    "pl": "Zwykły sos pomidorowy do maczania."
+   }
+  },
+  {
+   "name": {
+    "en": "Big Mack",
+    "pl": "Big Mack"
+   },
+   "price": 5,
+   "desc": {
+    "en": "The burger-style sauce from the Big Mack pizza.",
+    "pl": "Burgerowy sos z pizzy Big Mack."
+   }
+  },
+  {
+   "name": {
+    "en": "Honey Mustard",
+    "pl": "Miodowo-musztardowy"
+   },
+   "price": 5,
+   "desc": {
+    "en": "Sweet, sharp, good with the Cubano.",
+    "pl": "Słodko-ostry, pasuje do Cubano."
+   }
+  },
+  {
+   "name": {
+    "en": "BBQ (smoked plum)",
+    "pl": "BBQ (z wędzoną śliwką)"
+   },
+   "price": 5,
+   "desc": {
+    "en": "House BBQ with smoked plum.",
+    "pl": "Domowe BBQ z wędzoną śliwką."
+   }
+  }
+ ]
+}
