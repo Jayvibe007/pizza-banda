@@ -127,9 +127,10 @@
       applyFilter();
     });
   });
-  fetch('data/menu.json').then(function(r){ return r.json(); }).then(function(j){ menu = j; renderMenu(); }).catch(function(){
+  var idle = window.requestIdleCallback ? function(f){ requestIdleCallback(f, {timeout:1500}); } : function(f){ setTimeout(f, 300); };
+  idle(function(){ fetch('data/menu.json').then(function(r){ return r.json(); }).then(function(j){ menu = j; renderMenu(); }).catch(function(){
     $('#pizzaList').innerHTML = '<li class="mi"><p style="padding:1rem 0">Menu unavailable right now. See Pyszne.pl or call +48 729 776 193.</p></li>';
-  });
+  }); });
 
   /* ---------- Find your pie ---------- */
   var card = $('#finderCard'), qs = $$('.fy-q', card), bars = $$('.fy-progress i', card), ans = {}, qi = 0;
@@ -207,10 +208,10 @@
   ];
   function srcset(p){ return p.w.map(function(w){ return 'assets/img/' + p.n + '-' + w + '.webp ' + w + 'w'; }).join(', '); }
   var grid = $('#galleryGrid');
-  grid.innerHTML = photos.map(function(p,i){
+  idle(function(){ grid.innerHTML = photos.map(function(p,i){
     var W = p.w[p.w.length-1], H = Math.round(W * p.r[1] / p.r[0]);
     return '<button type="button" class="g" data-i="' + i + '" style="aspect-ratio:' + p.r[0] + '/' + p.r[1] + '"><img src="assets/img/' + p.n + '-' + p.w[0] + '.webp" srcset="' + srcset(p) + '" sizes="(max-width:760px) 80vw, 45vw" width="' + W + '" height="' + H + '" alt="' + esc(p.alt) + '" loading="lazy" decoding="async"><figcaption>' + esc(p.by) + ' / ' + p.site + '</figcaption></button>';
-  }).join('');
+  }).join(''); });
   var lb = $('#lightbox'), lbImg = $('#lbImg'), lbCap = $('#lbCap'), cur = 0;
   function show(i){
     cur = (i + photos.length) % photos.length; var p = photos[cur];
