@@ -6,6 +6,7 @@
   var T = function(k, en){ return (window.PB && window.PB.t && window.PB.t(k)) || en; };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var PYS = 'https://www.pyszne.pl/menu/pizza-banda-gdansk';
+  var idle = window.requestIdleCallback ? function(f){ requestIdleCallback(f, {timeout:1500}); } : function(f){ setTimeout(f, 300); };
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
 
   /* ---------- Header ---------- */
@@ -127,7 +128,6 @@
       applyFilter();
     });
   });
-  var idle = window.requestIdleCallback ? function(f){ requestIdleCallback(f, {timeout:1500}); } : function(f){ setTimeout(f, 300); };
   idle(function(){ fetch('data/menu.json').then(function(r){ return r.json(); }).then(function(j){ menu = j; renderMenu(); }).catch(function(){
     $('#pizzaList').innerHTML = '<li class="mi"><p style="padding:1rem 0">Menu unavailable right now. See Pyszne.pl or call +48 729 776 193.</p></li>';
   }); });
@@ -250,5 +250,5 @@
     splitManifesto(); renderMenu();
     if(!$('#fyResult').hidden) showResult();
   });
-  splitManifesto(); paintParallax();
+  idle(function(){ splitManifesto(); paintParallax(); });
 })();
