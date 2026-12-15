@@ -61,12 +61,12 @@ h1,h2,h3{margin:0;font-weight:400}
 .hero-media img{object-fit:cover;object-position:60% 50%;transform-origin:65% 50%;animation:kb 18s var(--ease) both}
 @keyframes kb{from{transform:scale(1.14)}to{transform:scale(1.02)}}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,11,10,.92) 0%,rgba(13,11,10,.7) 38%,rgba(13,11,10,.12) 70%,rgba(13,11,10,.1) 100%),linear-gradient(0deg,rgba(13,11,10,.85) 0%,rgba(13,11,10,0) 45%)}
-.hero-inner{position:relative;z-index:2;width:100%;padding:calc(var(--hdr) + 2rem) var(--pad) clamp(3rem,8vh,6rem)}
+.hero-inner{position:relative;z-index:2;width:100%;padding:calc(var(--hdr) + 4.5rem) var(--pad) clamp(3rem,8vh,6rem)}
 .hero-eyebrow{display:flex;align-items:center;gap:.7rem;font-size:.82rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);margin:0 0 1.2rem}
 .pulse{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(214,39,24,.7);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 12px rgba(214,39,24,0)}100%{box-shadow:0 0 0 0 rgba(214,39,24,0)}}
-.hero-title{font-family:var(--display);text-transform:uppercase;font-size:clamp(4.4rem,15.5vw,15rem);line-height:.84;letter-spacing:-.01em;margin:0}
-.ln{display:block;overflow:hidden;padding-bottom:.02em}
+.hero-title{font-family:var(--display);text-transform:uppercase;font-size:clamp(4rem,min(15vw,21vh),15rem);line-height:.84;letter-spacing:-.01em;margin:0}
+.ln{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.05em}
 .ln>span{display:inline-block;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
 .ln:nth-child(2)>span{animation-delay:.12s}.ln:nth-child(3)>span{animation-delay:.24s}
 @keyframes rise{to{transform:none}}
@@ -93,8 +93,8 @@ h1,h2,h3{margin:0;font-weight:400}
 /* manifesto */
 .manifesto{padding:clamp(5rem,14vw,11rem) var(--pad) clamp(4rem,10vw,8rem);max-width:1500px;margin:0 auto}
 .manifesto-text{font-family:var(--display);text-transform:uppercase;font-size:clamp(2.1rem,5.6vw,5.4rem);line-height:1.02;margin:0;letter-spacing:.003em}
-.manifesto-text .w{opacity:.16;transition:opacity .5s,color .5s}
-.manifesto-text .w.lit{opacity:1}
+.manifesto-text .w{color:rgba(244,234,215,.4);transition:color .5s}
+.manifesto-text .w.lit{color:var(--cream)}
 .manifesto-text .w.hl.lit{color:var(--yellow)}
 /* anatomy */
 .anatomy{display:grid;grid-template-columns:1fr 1fr;gap:0;position:relative;background:var(--cream);color:var(--ink)}
@@ -305,6 +305,13 @@ body.theme-independence .banner{background:#fff;color:var(--red)}
  html{scroll-behavior:auto}
  .ln>span{transform:none}.hero-lede,.hero-ctas,.hero-hours{opacity:1}
  .js .reveal{opacity:1;transform:none}
- .manifesto-text .w{opacity:1}
+ .manifesto-text .w{color:var(--cream)}
 }
 .hdr.menu-open{backdrop-filter:none;-webkit-backdrop-filter:none;background:transparent;box-shadow:none;transform:none}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.badge{position:absolute;right:calc(var(--pad) + 2rem);bottom:clamp(5rem,14vh,9rem);width:clamp(120px,11vw,170px);z-index:3;animation:spin 24s linear infinite;filter:drop-shadow(0 12px 24px rgba(0,0,0,.45))}
+@keyframes spin{to{transform:rotate(360deg)}}
+html[lang=pl] .hero-title{font-size:clamp(3.1rem,min(16.5vw,17vh),12rem)}
+@media (max-width:760px){.badge{width:96px;right:1rem;bottom:auto;top:calc(var(--hdr) + 2.6rem)}}
