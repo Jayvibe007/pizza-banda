@@ -25,12 +25,17 @@
     var b = document.getElementById('themeBanner'); if(!b) return;
     var withB = current.filter(function(t){return t.banner;});
     if(!withB.length){ b.hidden = true; return; }
+    try{ if(sessionStorage.getItem('pb-banner-x')) { b.hidden = true; return; } }catch(e){}
     var t = withB[withB.length-1].banner, L = lang();
     document.getElementById('bannerTitle').textContent = t.title[L] || t.title.en;
     document.getElementById('bannerText').textContent = ' ' + (t.text[L] || t.text.en);
     b.hidden = false;
   }
   document.addEventListener('langchange', banner);
+  function bannerIn(){ var b = document.getElementById('themeBanner'); if(b) b.classList.toggle('in', window.scrollY > window.innerHeight * 0.7); }
+  addEventListener('scroll', bannerIn, {passive:true});
+  var bx = document.getElementById('bannerClose');
+  if(bx) bx.addEventListener('click', function(){ document.getElementById('themeBanner').hidden = true; try{ sessionStorage.setItem('pb-banner-x','1'); }catch(e){} });
 
   /* ---- effects ---- */
   var cv = document.getElementById('fx'), ctx = cv.getContext('2d'), parts = [], raf = null, kind = null, W=0, H=0;
