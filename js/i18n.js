@@ -1,27 +1,174 @@
-/* EN/PL toggle. English lives in the HTML, Polish in this dictionary. */
+/* EN/PL instant bilingual toggle */
 (function(){
-  var PL = {"nav.finder":"Znajdź swoją pizzę","nav.menu":"Menu","nav.room":"Lokal","nav.visit":"Dojazd","nav.finderShort":"Wybierz pizzę","cta.order":"Zamów","cta.orderOnline":"Zamów online","cta.call":"Zadzwoń","cta.directions":"Dojazd","hero.eyebrow":"Pizza w stylu Detroit · Szeroka 121/122 · Stare Miasto","hero.l1":"Kwadratowa.","hero.l2":"Chrupiąca.","hero.l3":"Głośna.","hero.lede":"Pizza Detroit pieczona w blaszce, z karmelizowanymi serowymi brzegami i sosem na wierzchu. Kwadratowe kawałki do dzielenia się, w samym sercu Starego Miasta.","hero.hours":"Codziennie 12:00–22:00","ph.hoursShort":"[godziny do potwierdzenia]","credit.hero":"Zdjęcie ilustracyjne · khezez / Pexels","man.kicker":"Czym jest styl Detroit?","man.text":"Jedna blaszka. Ser dociśnięty aż do brzegu, aż zamieni się w ciemną, chrupiącą, złotą ramkę. Puszysty, lekki środek. Sos pomidorowy na wierzchu, żeby spód został chrupiący. Krojona w kwadraty, żeby każdy dostał róg. No, prawie każdy.","an.s1h":"Blaszka","an.s1p":"Piecze się w prostokątnej blaszce, dlatego każdy kawałek ma rogi. Ciasto rośnie w blaszce w lekką, puszystą płytę.","an.s2h":"Brzeg","an.s2p":"Ser sięga aż do ścianek i karmelizuje się przy gorącym metalu w chrupiącą, koronkową koronę. O ten kawałek toczy się walka.","an.s3h":"Sos","an.s3p":"Pomidory idą na wierzch, nie pod spód, więc spód zostaje chrupiący. Potem maczaj: hot honey, blue cheese, chipotle i siedem innych domowych dipów.","fy.kicker":"Nie możesz się zdecydować?","fy.h2":"Znajdź swoją pizzę.","fy.sub":"Trzy szybkie pytania. Jedna prawdziwa pizza z naszego menu.","fy.q1":"Z mięsem czy bez?","fy.q1a":"Z mięsem","fy.q1b":"Bez mięsa","fy.q2":"Jak ostro?","fy.q2a":"Łagodnie","fy.q2b":"Lekko pikantnie","fy.q2c":"Ogień","fy.q3":"Jaki nastrój?","fy.q3a":"Klasyka","fy.q3b":"Bardzo serowa","fy.q3c":"Słodko i dymnie","fy.q3d":"Coś szalonego","fy.yours":"Twoja pizza to","fy.order":"Zamów na Pyszne.pl","fy.menu":"Zobacz w menu","fy.again":"Jeszcze raz","fy.alsoTry":"Spróbuj też:","fy.w.mild":"łagodna","fy.w.kick":"lekko pikantna","fy.w.fire":"naprawdę ostra","fy.w.veg":"Bez mięsa","fy.w.meat":"Z mięsem","fy.w.addHeat":"Chcesz ostrzej? Dobierz dip Hot Honey albo Buffalo.","menu.kicker":"Tablica","menu.h2":"Menu.","f.all":"Wszystkie","f.best":"Bestseller","f.hot":"Ostre","f.veg":"Bez mięsa","menu.tip":"Kliknij pizzę, żeby zobaczyć, co na niej jest.","menu.dipsH":"Dziesięć domowych dipów","menu.dipsP":"Po 5 zł. Maczaj skórkę, maczaj rogi, maczaj wszystko.","menu.morep":"Poza pizzą w karcie są sałatki, lemoniady, koktajle i piwo.","ph.drinks":"[Napoje, sałatki i desery z cenami: do potwierdzenia]","ph.classica":"[Classica: wcześniejsze menu Pizza Banda miało też cienkie pizze w stylu włoskim z pomidorami San Marzano i fior di latte. Czy są na Szerokiej? Do potwierdzenia]","ph.allergens":"[Informacje o alergenach: do potwierdzenia]","menu.source":"Ceny według oferty dostawy na <a href=\"https://www.pyszne.pl/menu/pizza-banda-gdansk\" target=\"_blank\" rel=\"noopener\">Pyszne.pl</a> (sprawdzone 15.12.2026); dipy według <a href=\"https://glovoapp.com/en/pl/trojmiasto/stores/pizza-banda-detroit-classic-style-pizza-gdn\" target=\"_blank\" rel=\"noopener\">Glovo</a>. Ceny w lokalu mogą się różnić. <span class=\"ph\">[Ceny do potwierdzenia]</span>","room.kicker":"Lokal","room.h2":"Diner z Detroit, kilka kroków od Hali Targowej.","room.p1":"Czerwień, granat, biel i czerń. Ceglane ściany, plakaty i zdjęcia z Detroit, rękawice baseballowe i flaga USA, a przed wejściem mały ogródek. Lunch, późna kolacja, pizza i piwo ze znajomymi: to jest to miejsce.","room.p2":"Pizza Banda zaczęła w lutym 2025 jako mała kuchnia z pizzą Detroit na ulicy Cedrowej, a w 2026 przeniosła się na Szeroką. Zespół szkolił się w USA, a pizza Milly's nosi nazwę chicagowskiego lokalu, w którym się uczyli.","room.src":"Wnętrze według opisu na <a href=\"https://www.trojmiasto.pl/kulinaria/Nowe-lokale-kuchnia-kaszubska-pizza-kawa-i-kolacze-n225792.html\" target=\"_blank\" rel=\"noopener\">Trojmiasto.pl</a>, wrzesień 2026. <span class=\"ph\">[Historia do potwierdzenia · własne zdjęcia wnętrza do dodania]</span>","credit.room":"Zdjęcie ilustracyjne · Anna Shvets / Pexels","gal.h2":"Kwadrat to nowe koło.","gal.note":"Ilustracyjne zdjęcia stockowe (licencje Pexels i Unsplash), nie zdjęcia pizz Pizza Banda. [Własne zdjęcia do dodania]","gal.illus":"Zdjęcie ilustracyjne","rev.kicker":"Publiczne oceny","rev.reviews":"opinii","rev.ratings":"ocen","rev.viaRG":"przez Restaurant Guru, paź 2026","rev.viaTM":"odczyt 15.12.2026","rev.taPh":"[Nie znaleziono jeszcze wizytówki]","rev.t1":"Goście z Detroit mówią, że smakuje autentycznie.","rev.t2":"Dipy, zwłaszcza blue cheese, zbierają mnóstwo pochwał.","rev.t3":"Gdańszczanie piszą, że to nowy, inny rodzaj pizzy w mieście.","rev.paraphrase":"Parafraza publicznych opinii z Google i Trojmiasto.pl. Kliknij ocenę, by zobaczyć aktualne źródło.","order.big":"Głodny?","order.p":"Banda z dostawą albo telefon i odbiór osobisty.","visit.kicker":"Znajdź nas","visit.old":"Stare Miasto, obok Hali Targowej","visit.hours":"Godziny","visit.hoursv":"Pon–Niedz 12:00–22:00","ph.hours":"[Godziny do potwierdzenia]","visit.phone":"Telefon","visit.email":"E-mail","ph.email":"[E-mail do potwierdzenia]","visit.social":"Social media","visit.gmaps":"Otwórz w Mapach Google","visit.mapLoading":"Ładowanie mapy…","foot.tag":"Pizza w stylu Detroit · ul. Szeroka 121/122 · Gdańsk","foot.fine":"Szkic strony. Zdjęcia to ilustracyjne darmowe zdjęcia stockowe z Pexels i Unsplash, podpisane na każdym zdjęciu; pełna lista w SOURCES.md na GitHubie. Dane z publicznych źródeł; pozycje w [ ] wymagają potwierdzenia."};
-  var els = Array.prototype.slice.call(document.querySelectorAll('[data-i18n],[data-i18n-html]'));
-  els.forEach(function(el){ el.__en = el.innerHTML; });
-  function wrapPh(s){ return s.replace(/\[[^\]]*\]/g, function(m){ return '<span class="ph">' + m + '</span>'; }); }
-  function apply(lang){
-    document.documentElement.lang = lang;
-    els.forEach(function(el){
-      var key = el.getAttribute('data-i18n') || el.getAttribute('data-i18n-html');
-      if(lang === 'pl' && PL[key] !== undefined){
-        el.innerHTML = el.hasAttribute('data-i18n-html') || el.classList.contains('ph') || el.closest('.ph') ? PL[key] : wrapPh(PL[key]);
-      } else { el.innerHTML = el.__en; }
-    });
-    document.querySelectorAll('.lang button').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
-    try{ localStorage.setItem('pb-lang', lang); }catch(e){}
-    document.dispatchEvent(new CustomEvent('langchange', {detail:lang}));
+  var PL = {
+    "nav.finder":"Wybierz & Box",
+    "nav.menu":"Menu",
+    "nav.club":"Banda Club",
+    "nav.room":"Lokal",
+    "nav.visit":"Dojazd",
+    "nav.finderShort":"Box / Pizza",
+    "nav.clubShort":"Klub",
+    "cta.order":"Zamów",
+    "cta.buildBox":"Złóż Box",
+    "cta.call":"Zadzwoń",
+    "cta.directions":"Dojazd",
+    "hero.badge":"JEDYNA TAKA PIZZA DETROIT W TRÓJMIEŚCIE",
+    "hero.eyebrow":"ul. Szeroka 121/122 · Stare Miasto Gdańsk",
+    "hero.l1":"Kwadratowa.",
+    "hero.l2":"Chrupiąca.",
+    "hero.l3":"Głośna.",
+    "hero.lede":"Pieczona w stalowych blaszkach, aż ser zamieni się w ciemną, koronkową, chrupiącą koronę frico. Puszysty środek, sos pomidorowy na wierzchu i 10 domowych dipów — w samym sercu Starego Miasta.",
+    "hero.ctaBox":"Wybierz pizzę lub złóż Box",
+    "hero.ctaPickup":"Zadzwoń po odbiór",
+    "hero.ctaClub":"Karta Banda Club",
+    "hero.tGoogle":"Google · 324 opinie",
+    "hero.tTroj":"Trojmiasto.pl",
+    "hero.tPan":"4 chrupiące rogi w blaszce",
+    "hero.tHours":"Codziennie na Szerokiej",
+    "hero.hours":"Codziennie 12:00–22:00",
+    "hero.hoursShort":"Codziennie 12:00–22:00",
+    "open.now":"OTWARTE · DO 22:00",
+    "open.closed":"OTWIERAMY O 12:00",
+    "man.kicker":"Czym jest styl Detroit?",
+    "man.text":"Jedna stalowa blaszka. Ser dociśnięty aż do ścianek, aż zamieni się w ciemną, chrupiącą, złotą ramkę frico. Puszysty, lekki środek. Sos pomidorowy na wierzchu, żeby spód został chrupiący. Krojona w kwadraty, żeby każdy dostał róg. No, prawie każdy.",
+    "an.s1h":"Stalowa blaszka",
+    "an.s1p":"Pieczemy w prostokątnej blaszce 25 × 20 cm, dlatego każda pizza daje cztery chrupiące rogi. Ciasto rośnie w blaszce w lekką, puszystą płytę z chrupiącym spodem.",
+    "an.s2h":"Korona frico",
+    "an.s2p":"Ser sięga aż do gorących ścianek i karmelizuje się w ciemną, koronkową ramkę. O ten kawałek zawsze toczy się walka.",
+    "an.s3h":"Sos na wierzchu i dipy",
+    "an.s3p":"Pomidory idą na wierzch, nigdy pod spód, więc spód zostaje chrupiący. Potem maczaj każdy róg w Hot Honey, Blue Cheese, Sweet Home Alabama albo siedmiu innych dipach po 5 zł.",
+    "fy.kicker":"Interaktywny doradca zamówienia",
+    "fy.h2":"Znajdź swoją pizzę. Albo złóż Box.",
+    "fy.sub":"Kliknij, na co masz ochotę, albo dobierz zestaw kwadratowych pizz dla ekipy z podziałem na osobę.",
+    "fy.tabPie":"Znajdź swoją pizzę",
+    "fy.tabBox":"Złóż Box dla ekipy",
+    "crave.pep":"Chrupiące Pepperoni",
+    "crave.veg":"Bez mięsa / Vege",
+    "crave.hot":"Ostre i konkretne",
+    "crave.cheese":"Maksimum sera",
+    "crave.sweet":"Słodko i dymnie",
+    "crave.wild":"Szalone hity",
+    "fy.order":"Zamów na Pyszne.pl ↗",
+    "fy.addBox":"+ Dodaj do Boxa",
+    "fy.added":"Dodano do Boxa ✓",
+    "fy.bestDip":"Polecany dip (5 zł):",
+    "box.sizeLabel":"Dla ilu osób?",
+    "box.vibeLabel":"Klimat stołu",
+    "box.vCrowd":"Pewniaki dla wszystkich",
+    "box.vMixed":"Pół mięsne / pół vege",
+    "box.vHeat":"Dla fanów ostrości",
+    "box.vVeg":"100% Vege",
+    "box.sumKicker":"Twój Kwadratowy Box",
+    "box.total":"Szacowana suma",
+    "box.perPerson":"Na osobę",
+    "box.corners":"Chrupiących rogów",
+    "box.note":"Wyliczone według publicznych cen Pyszne.pl (pizze 46–59 zł, dipy 5 zł). Zadzwoń bezpośrednio po gorący odbiór na Szerokiej.",
+    "box.callBtn":"Zadzwoń po odbiór · +48 729 776 193",
+    "box.copyBtn":"Skopiuj listę zamówienia",
+    "box.copied":"Skopiowano listę zamówienia!",
+    "menu.kicker":"Tablica · Blaszki Detroit 25 × 20 cm",
+    "menu.h2":"Menu.",
+    "f.all":"Wszystkie (14)",
+    "f.best":"Bestsellery",
+    "f.hot":"Ostre",
+    "f.veg":"Bez mięsa",
+    "menu.tip":"Kliknij pizzę, żeby zobaczyć składniki, albo + Box, żeby dodać ją do zestawu.",
+    "menu.dipsH":"Dziesięć domowych dipów · 5 zł",
+    "menu.dipsP":"Maczaj brzegi, maczaj rogi, maczaj wszystko.",
+    "menu.morep":"Na miejscu przy Szerokiej czekają też sałatki, lemoniady, koktajle i piwo.",
+    "menu.source":"Ceny według publicznej oferty <a href=\"https://www.pyszne.pl/menu/pizza-banda-gdansk\" target=\"_blank\" rel=\"noopener\">Pyszne.pl</a> i <a href=\"https://glovoapp.com/en/pl/trojmiasto/stores/pizza-banda-detroit-classic-style-pizza-gdn\" target=\"_blank\" rel=\"noopener\">Glovo</a> (grudzień 2026); karta lokalna i napoje potwierdzane przy starcie.",
+    "club.badge":"BANDA CLUB · KARTA PIECZĄTKOWA BEZ APLIKACJI",
+    "club.h2":"Skanuj. Zbieraj. Jedz darmowe rogi.",
+    "club.lede":"Bez instalowania aplikacji, bez papierowych kartek i bez miesięcznych abonamentów. Goście skanują kod QR przy ladzie na Szerokiej, zbierają 8 pieczątek w telefonie i odbierają nagrodę jednorazowym kodem.",
+    "club.p1":"Działa na iPhone i Android w 2 sekundy — zero barier z App Store.",
+    "club.p2":"Zamienia klientów z aplikacji dostawczych w stałych gości na miejscu.",
+    "club.p3":"100% własny system bez abonamentu — przykładowa zasada nagrody do ustawienia na start.",
+    "club.revText":"Smakowały chrupiące rogi na Szerokiej? Szczera opinia pomaga lokalnym miejscom.",
+    "club.revBtn":"Zostaw opinię w Google",
+    "club.cardTitle":"KARTA BANDA CLUB",
+    "club.ruleTag":"PRZYKŁADOWA ZASADA · DO USTAWIENIA NA START",
+    "club.ruleDesc":"Zbierz 8 kwadratowych pieczątek → odbierz darmowy kawałek lub zestaw dipów przy 9. wizycie.",
+    "club.redeemLbl":"JEDNORAZOWY KOD DLA OBSŁUGI",
+    "club.stampBtn":"Przybij pieczątkę (+1)",
+    "club.resetBtn":"Resetuj demo",
+    "room.kicker":"Szeroka 121/122 · Stare Miasto Gdańsk",
+    "room.h2":"Czerwona cegła.<br>Stalowe blaszki.<br>Klimat amerykańskiego dinera.",
+    "room.p1":"Gdańska cegła spotyka granatowe loże, czerwone akcenty i ogródek na ciepłe wieczory na Starym Mieście. Siadajcie razem, zamówcie dwie prostokątne blaszki i podajcie dipy.",
+    "room.p2":"Pizza Banda wystartowała 25 lutego 2025 na ul. Cedrowej, a w 2026 roku przeniosła się w serce Starego Miasta na ul. Szeroką. Zespół szkolił się w USA, a pizza Milly's nawiązuje do lokalu z Chicago.",
+    "room.src":"Wnętrze i przeprowadzka opisane przez <a href=\"https://www.trojmiasto.pl/kulinaria/Nowe-lokale-kuchnia-kaszubska-pizza-kawa-i-kolacze-n225792.html\" target=\"_blank\" rel=\"noopener\">Trojmiasto.pl</a> (wrzesień 2026). Zdjęcia koncepcyjne gotowe do podmiany po sesji w lokalu.",
+    "gal.h2":"Kwadrat to nowe koło.",
+    "gal.note":"Edytorialowe zdjęcia koncepcyjne — gotowe do podmiany własną sesją z ul. Szerokiej przy starcie.",
+    "rev.kicker":"Zweryfikowane oceny publiczne",
+    "rev.reviews":"opinii",
+    "rev.ratings":"ocen",
+    "rev.viaRG":"wg Restaurant Guru, paź 2026",
+    "rev.viaTM":"Trójmiejski przewodnik",
+    "rev.viaOrly":"Zbiorczy wynik ocen",
+    "ord.kicker":"Prosto ze stalowej blaszki",
+    "ord.h2":"Odbierz bezpośrednio. Lub zamów z dostawą.",
+    "ord.sub":"Jesteś na Starym Mieście? Zadzwoń po gorący odbiór na Szerokiej bez prowizji aplikacji — albo zamów dowóz w całym Gdańsku.",
+    "ord.bestTag":"NAJŚWIEŻSZE · BEZ PROWIZJI APLIKACJI",
+    "ord.directH":"Odbiór osobisty i stolik",
+    "ord.directP":"Zadzwoń wcześniej, wpadnij na ul. Szeroką 121/122 i odbierz pizzę prosto z pieca.",
+    "ord.callNow":"Zadzwoń +48 729 776 193",
+    "ord.delivTag":"DOSTAWA W GDAŃSKU",
+    "ord.appsH":"Platformy dostawcze",
+    "ord.appsP":"Zostajesz w domu? Zamów Pizza Banda w ulubionej aplikacji.",
+    "visit.kicker":"Znajdź nas na Starym Mieście",
+    "visit.h2":"Szeroka 121/122.",
+    "visit.addr":"Adres",
+    "visit.copy":"Kopiuj",
+    "visit.copied":"Skopiowano!",
+    "visit.hours":"Godziny",
+    "visit.phone":"Telefon",
+    "visit.social":"Social media",
+    "visit.gmaps":"Otwórz w Google Maps",
+    "visit.mapLoading":"Ładowanie mapy…",
+    "foot.tag":"Pizza w stylu Detroit · ul. Szeroka 121/122 · Stare Miasto Gdańsk",
+    "foot.fine":"Flagowy projekt strony dla Pizza Banda Gdańsk. Dane zweryfikowane z publicznych źródeł (grudzień 2026); wizualizacje koncepcyjne i zasady Banda Club w pełni konfigurowalne przy wdrożeniu. Pełna lista źródeł w SOURCES.md."
+  };
+
+  var EN = {}, cur = 'en';
+  function capture(){
+    document.querySelectorAll('[data-i18n]').forEach(function(el){ EN[el.dataset.i18n] = el.textContent; });
+    document.querySelectorAll('[data-i18n-html]').forEach(function(el){ EN[el.dataset.i18nHtml] = el.innerHTML; });
   }
-  window.PB = window.PB || {};
-  window.PB.lang = function(){ return document.documentElement.lang === 'pl' ? 'pl' : 'en'; };
-  window.PB.t = function(key){ return (window.PB.lang() === 'pl' && PL[key]) || ''; };
-  document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click', function(){ apply(b.dataset.lang); }); });
-  var saved = null; try{ saved = localStorage.getItem('pb-lang'); }catch(e){}
-  var q = new URLSearchParams(location.search).get('lang');
-  var start = q || saved || ((navigator.language || '').toLowerCase().indexOf('pl') === 0 ? 'pl' : 'en');
-  if(start === 'pl') apply('pl');
+  function apply(l){
+    cur = l === 'pl' ? 'pl' : 'en';
+    document.documentElement.lang = cur;
+    var dict = cur === 'pl' ? PL : EN;
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k = el.dataset.i18n;
+      if(dict[k] != null) el.textContent = dict[k];
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(function(el){
+      var k = el.dataset.i18nHtml;
+      if(dict[k] != null) el.innerHTML = dict[k];
+    });
+    document.querySelectorAll('.lang button').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.dataset.lang === cur));
+    });
+    try { localStorage.setItem('pb-lang', cur); } catch(e){}
+    window.dispatchEvent(new CustomEvent('pb:lang', { detail: cur }));
+  }
+  window.PB = {
+    lang: function(){ return cur; },
+    t: function(k, fallback){
+      if(cur === 'pl' && PL[k] != null) return PL[k];
+      if(EN[k] != null) return EN[k];
+      return fallback != null ? fallback : k;
+    },
+    setLang: apply
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    capture();
+    document.querySelectorAll('.lang button').forEach(function(b){
+      b.addEventListener('click', function(){ apply(b.dataset.lang); });
+    });
+    var q = new URLSearchParams(location.search).get('lang');
+    var saved = null;
+    try { saved = localStorage.getItem('pb-lang'); } catch(e){}
+    if(q === 'pl' || q === 'en') apply(q);
+    else if(saved === 'pl') apply('pl');
+  });
 })();
